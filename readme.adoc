@@ -3,3 +3,5 @@
 This is a sample Shadowrocket configuration file.
 
 本配置使用 [原作者](https://github.com/h2y/Shadowrocket-ADBlock-Rules) 的规则
+
+如果使用使用请，从这个下载地址导入 `https://raw.githubusercontent.com/halcyon666/shadowrocket-rules/main/sr_top500_banlist_ad.conf`
