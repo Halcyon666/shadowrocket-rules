@@ -1,0 +1,5 @@
+== Shadowrocket config file
+
+This is a sample Shadowrocket configuration file.
+
+本配置使用 [原作者](https://github.com/h2y/Shadowrocket-ADBlock-Rules) 的规则
